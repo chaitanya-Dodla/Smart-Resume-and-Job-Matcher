@@ -15,11 +15,18 @@ SKILLS = [
     "data science",
     "pandas",
     "numpy",
+    "streamlit",
+    "django",
+    "flask",
+    "react",
+    "git",
     "aws",
     "excel",
     "mongodb",
     "mysql",
     "power bi",
+    "tensorflow",
+    "scikit-learn"
 ]
 
 
