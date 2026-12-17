@@ -1,0 +1,7 @@
+role,description,skills
+Python Developer,"Develop applications using Python Django and SQL","python;django;sql;
+Java Developer,"Build software applications using Java and databases","java;sql;
+Data Analyst,"Analyze datasets using Python Pandas NumPy and Excel","python;pandas;numpy;excel;sql"
+Machine Learning Engineer,"Develop machine learning models using Python ,"python;machine learning;numpy;
+Web Developer,"Develop websites using HTML CSS JavaScript and React","html;css;javascript;react"
+Data Scientist,"Work with data science machine learning and Python","python;data science;machine learning;pandas"
